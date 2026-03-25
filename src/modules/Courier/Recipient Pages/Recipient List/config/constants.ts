@@ -1,0 +1,41 @@
+export const headerForUser = [
+  'ID',
+  "Sender's ID",
+  "Recipient's Name",
+  'Account Number',
+  'Email',
+  'Phone',
+  'Company',
+  'Department',
+  // "Address",
+  // "City",
+  // "State",
+  'Country',
+  'Zip Code',
+  // "Postal Code",
+  'Created Date',
+  'Delete',
+  'View',
+  // "View",
+  'Edit',
+];
+
+export const tableLayout = [
+  'item?.id',
+  'item?.sendersId',
+  'item?.recipientsName',
+  'item?.accountNo',
+  'item?.email',
+  'item?.phone',
+  'item?.company',
+  'item?.department',
+  // "item?.address",
+  // "item?.city",
+  // "item?.state",
+  'item?.country',
+  'item?.zipCode',
+  // "item?.postalCode",
+  'item?.createdAt?.slice(0, 10)',
+];
+
+export const keys = ['searchTerm'];

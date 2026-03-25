@@ -1,0 +1,40 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        shadeOfGreen: "rgba(var(--shadeOfGreen))",
+        lightShadeOfBlueGray: "rgba(var(--lightShadeOfBlueGray))",
+        shadeOfLightYellow: "rgba(var(--shadeOfLightYellow))",
+        shadeOfGray: "rgba(var(--shadeOfGray))",
+        solidBlack: "rgba(var(--solidBlack))",
+        solidWhite: "rgba(var(--solidWhite))",
+        borderColor: "rgba(var(--borderColor))",
+        linkColor: "rgba(var(--linkColor))",
+        inputTextColor: "rgba(var(--inputTextColor))",
+        btnPrimary: "rgba(var(--btnPrimary))",
+        btnSecondary: "rgba(var(--btnSecondary))",
+        btnGhost: "rgba(var(--btnGhost))",
+        editCardBorderColor: "rgba(var(--editCardBorderColor))",
+        shadeOfRed: "var(--shadeOfRed)",
+        lightRed: "rgba(var(--lightRed))",
+        profileDetailsTextColor: "rgba(var(--profileDetailsTextColor))",
+        lightGray: "rgba(var(--lightGray))",
+        bgGray: "rgba(var(--bgGray))",
+        background: "rgba(var(--background))",
+        primary: "rgba(var(--primary))",
+        secondary: "rgba(var(--secondary))",
+        accent: "rgba(var(--accent))",
+        text: "rgba(var(--text))",
+        border: "rgba(var(--border))",
+        // Ensure these exist in your config extend -> colors
+        accent: "rgba(var(--accent), <alpha-value>)",
+        background: "rgba(var(--background), <alpha-value>)",
+        text: "rgba(var(--text), <alpha-value>)",
+      },
+    },
+  },
+  plugins: [],
+};
